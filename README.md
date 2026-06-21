@@ -28,5 +28,5 @@ This script implements clean and highly optimized programming practices:
 ## How to Run
 Ensure you have Python installed, open your terminal in the project directory, and execute:
 ```bash
-python subnet\_calculator.py
+python subnet_calculator.py
 ```
